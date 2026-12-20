@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get a Free Quote | AH & AR Tech Vision</title>
+<link rel="stylesheet" href="quote.css">
+</head>
+<body>
+<header class="q-head">
+  <a href="index.html" class="q-logo">AH & AR <span>TECH VISION</span></a>
+  <a href="index.html" class="q-back">Back to website</a>
+</header>
+
+<main class="q-wrap">
+  <h1>Get a Free Quote</h1>
+  <p class="q-intro">Tell us what you need. We will review it and contact you with a price.</p>
+
+  <form id="quote-form" novalidate>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+
+    <fieldset>
+      <legend>Your details</legend>
+      <div class="row">
+        <label>Name *<input name="Name" required></label>
+        <label>Phone / WhatsApp *<input name="Phone" type="tel" required></label>
+      </div>
+      <div class="row">
+        <label>Email<input name="Email" type="email"></label>
+        <label>City / Area *<input name="Location" required></label>
+      </div>
+      <label>Property type
+        <select name="Property type">
+          <option>Home</option><option>Office</option><option>Shop / Retail</option>
+          <option>Factory / Warehouse</option><option>School / Institute</option><option>Other</option>
+        </select>
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>What do you need? *</legend>
+      <div class="checks" id="services">
+        <label><input type="checkbox" name="Services" value="CCTV Installation" data-sec="cctv"> CCTV Installation</label>
+        <label><input type="checkbox" name="Services" value="Network Installation" data-sec="net"> Network Installation</label>
+        <label><input type="checkbox" name="Services" value="Wi-Fi Solutions" data-sec="wifi"> Wi-Fi Solutions</label>
+        <label><input type="checkbox" name="Services" value="Network Troubleshooting" data-sec="trouble"> Network Troubleshooting</label>
+        <label><input type="checkbox" name="Services" value="Security Systems" data-sec="sec"> Security Systems</label>
+        <label><input type="checkbox" name="Services" value="Remote Monitoring" data-sec="remote"> Remote Monitoring</label>
+        <label><input type="checkbox" name="Services" value="IT Support" data-sec="it"> IT Support</label>
+        <label><input type="checkbox" name="Services" value="Maintenance Services" data-sec="maint"> Maintenance Services</label>
+      </div>
+    </fieldset>
+
+    <fieldset data-s="cctv" hidden disabled>
+      <legend>CCTV Installation</legend>
+      <div class="row">
+        <label>Number of cameras<input name="Number of cameras" type="number" min="1"></label>
+        <label>Camera type
+          <select name="Camera type"><option>Not sure</option><option>Dome</option><option>Bullet</option><option>PTZ (rotating)</option><option>Wi-Fi / Wireless</option></select>
+        </label>
+      </div>
+      <div class="row">
+        <label>Resolution
+          <select name="Resolution"><option>Not sure</option><option>2 MP</option><option>4 MP</option><option>5 MP</option><option>8 MP (4K)</option></select>
+        </label>
+        <label>Location of cameras
+          <select name="Indoor / Outdoor"><option>Indoor and outdoor</option><option>Indoor only</option><option>Outdoor only</option></select>
+        </label>
+      </div>
+      <div class="row">
+        <label>Recorder
+          <select name="Recorder"><option>Not sure</option><option>DVR</option><option>NVR (IP cameras)</option></select>
+        </label>
+        <label>Recording storage
+          <select name="Recording days"><option>Not sure</option><option>7 days</option><option>15 days</option><option>30 days</option><option>60+ days</option></select>
+        </label>
+      </div>
+      <div class="checks">
+        <label><input type="checkbox" name="CCTV extras" value="Audio recording"> Audio recording</label>
+        <label><input type="checkbox" name="CCTV extras" value="Color night vision"> Color night vision</label>
+        <label><input type="checkbox" name="CCTV extras" value="Monitor / screen"> Monitor / screen</label>
+      </div>
+    </fieldset>
+
+    <fieldset data-s="net" hidden disabled>
+      <legend>Network Installation</legend>
+      <div class="row">
+        <label>Number of network points<input name="Network points" type="number" min="1"></label>
+        <label>Type of work
+          <select name="Network work"><option>New installation</option><option>Extend existing network</option><option>Re-organize cabling</option></select>
+        </label>
+      </div>
+    </fieldset>
+
+    <fieldset data-s="wifi" hidden disabled>
+      <legend>Wi-Fi Solutions</legend>
+      <div class="row">
+        <label>Number of access points<input name="Access points" type="number" min="1"></label>
+        <label>Area to cover
+          <select name="Wi-Fi area"><option>Not sure</option><option>Up to 1,000 sq ft</option><option>1,000 - 3,000 sq ft</option><option>3,000 - 10,000 sq ft</option><option>10,000+ sq ft</option></select>
+        </label>
+      </div>
+      <label>Approx. number of users<input name="Wi-Fi users" type="number" min="1"></label>
+    </fieldset>
+
+    <fieldset data-s="trouble" hidden disabled>
+      <legend>Network Troubleshooting</legend>
+      <label>Describe the problem<textarea name="Network problem" rows="3"></textarea></label>
+    </fieldset>
+
+    <fieldset data-s="sec" hidden disabled>
+      <legend>Security Systems</legend>
+      <div class="checks">
+        <label><input type="checkbox" name="Security type" value="Access control"> Access control</label>
+        <label><input type="checkbox" name="Security type" value="Biometric system"> Biometric system</label>
+        <label><input type="checkbox" name="Security type" value="Other security solution"> Other</label>
+      </div>
+      <label>Number of doors / points<input name="Doors / points" type="number" min="1"></label>
+    </fieldset>
+
+    <fieldset data-s="remote" hidden disabled>
+      <legend>Remote Monitoring</legend>
+      <div class="row">
+        <label>View on
+          <select name="Remote view on"><option>Mobile</option><option>Computer</option><option>Both</option></select>
+        </label>
+        <label>Number of sites / branches<input name="Sites" type="number" min="1"></label>
+      </div>
+    </fieldset>
+
+    <fieldset data-s="it" hidden disabled>
+      <legend>IT Support</legend>
+      <div class="row">
+        <label>Number of computers / devices<input name="Devices" type="number" min="1"></label>
+        <label>Support type
+          <select name="IT support type"><option>One-time visit</option><option>Monthly contract</option></select>
+        </label>
+      </div>
+    </fieldset>
+
+    <fieldset data-s="maint" hidden disabled>
+      <legend>Maintenance Services</legend>
+      <div class="row">
+        <label>Maintenance plan
+          <select name="Maintenance plan"><option>One-time</option><option>Monthly</option><option>Quarterly</option><option>Yearly</option></select>
+        </label>
+        <label>System to maintain
+          <select name="Maintenance for"><option>CCTV</option><option>Network</option><option>CCTV and network</option></select>
+        </label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Anything else?</legend>
+      <label>Notes<textarea name="Notes" rows="3" placeholder="Building size, floors, budget, preferred brand, timeline..."></textarea></label>
+    </fieldset>
+
+    <div class="actions">
+      <button type="submit" class="b-main" id="send-btn">Send quote request</button>
+      <button type="button" class="b-wa" id="wa-btn">Send on WhatsApp instead</button>
+    </div>
+    <p id="q-status" role="status"></p>
+  </form>
+
+  <div id="q-done" hidden>
+    <h2>Request sent</h2>
+    <p>Thank you. We will contact you shortly with your quote. You can also send the same details on WhatsApp for a faster reply.</p>
+    <p><a id="wa-done" class="b-wa" target="_blank" rel="noopener">Send on WhatsApp</a>
+       <a class="b-link" href="index.html">Back to website</a></p>
+  </div>
+</main>
+<script src="quote.js"></script>
+</body>
+</html>

@@ -52,9 +52,17 @@
     ☰
 
 </button>
-        <a href="tel:+923394157775" class="phone">
-            +92 339 4157775
-        </a>
+        <div class="header-actions">
+            <a href="tel:+923394157775" class="phone">+92 339 4157775</a>
+            <div class="wa-wrap">
+                <button type="button" class="wa-toggle" id="wa-toggle" aria-expanded="false" aria-controls="wa-pop">💬 WhatsApp</button>
+                <div class="wa-pop" id="wa-pop" hidden>
+                    <p>Chat with us on WhatsApp</p>
+                    <strong>+92 339 4157775</strong>
+                    <a href="https://wa.me/923394157775" target="_blank" rel="noopener">Open WhatsApp</a>
+                </div>
+            </div>
+        </div>
     </header>
 
 
@@ -123,6 +131,7 @@
             <a href="#contact" class="btn secondary">
                 CONTACT US
             </a>
+            <a href="quote.html" target="_blank" rel="noopener" class="btn quote-btn">GET A QUOTE</a>
 
         </div>
 
@@ -342,8 +351,8 @@
                 <span>✓</span>
                 <p>Technical Support</p>
             </div>
-
-        
+        </div>
+    </div>
 </section>
     <!-- Services -->
     <section class="services" id="services">
@@ -559,8 +568,7 @@
         <div class="cta-buttons">
 
             <a
-                href="#contact"
-                class="btn cta-primary">
+                href="quote.html" target="_blank" rel="noopener" class="btn cta-primary">
 
                 GET A FREE QUOTE
 
@@ -643,12 +651,7 @@
                 <div>
                     <h4>WhatsApp</h4>
 
-                    <a href="https://wa.me/923394157775"
-                       target="_blank">
-
-                        Chat With Us
-
-                    </a>
+                    <a href="https://wa.me/923394157775?text=Hello%20AH%20%26%20AR%20Tech%20Vision" target="_blank" rel="noopener">+92 339 4157775 (tap to chat)</a>
                 </div>
 
             </div>
@@ -665,7 +668,7 @@
                 <div>
                     <h4>Email</h4>
 
-                    <a href="mailto:arahtechvision@gmail.com">
+                    <a href="mailto:arahtechvision@gmail.com?subject=Enquiry%20-%20AH%20%26%20AR%20Tech%20Vision">
 
                         arahtechvision@gmail.com
 
@@ -706,7 +709,7 @@
             </h3>
 
 
-            <form>
+            <form id="contact-form"><input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
 
                 <div class="form-row">
 
@@ -718,7 +721,7 @@
 
                         <input
                             type="text"
-                            placeholder="Enter your name"
+                            name="Name" placeholder="Enter your name"
                             required>
 
                     </div>
@@ -732,7 +735,7 @@
 
                         <input
                             type="tel"
-                            placeholder="Enter your phone number"
+                            name="Phone" placeholder="Enter your phone number"
                             required>
 
                     </div>
@@ -748,7 +751,7 @@
 
                     <input
                         type="email"
-                        placeholder="Enter your email">
+                        name="Email" placeholder="Enter your email">
 
                 </div>
 
@@ -759,7 +762,7 @@
                         Service Required
                     </label>
 
-                    <select>
+                    <select name="Service Required">
 
                         <option>
                             Select a service
@@ -801,7 +804,7 @@
                     </label>
 
                     <textarea
-                        rows="5"
+                        name="Message" rows="5"
                         placeholder="Tell us about your requirements..."
                         required></textarea>
 
@@ -815,6 +818,7 @@
                     SEND MESSAGE
 
                 </button>
+                <p class="form-status" id="form-status" role="status"></p>
 
             </form>
 
