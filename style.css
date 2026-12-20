@@ -2263,3 +2263,9 @@ header{min-height:100px}
   .hero-logo img{width:200px;margin:auto}
   .hero-content{margin-left:0}
 }
+
+/* WhatsApp icon */
+.wa-ico{width:20px;height:20px;fill:currentColor;flex:none}
+.wa-toggle{display:inline-flex;align-items:center;gap:8px}
+.wa-float{width:34px;height:34px;fill:#fff}
+.contact-icon .wa-ico{width:24px;height:24px}
